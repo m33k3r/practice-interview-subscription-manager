@@ -1,3 +1,4 @@
+import { ApiConsole } from "./ApiConsole";
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { request } from "./api";
@@ -48,7 +49,7 @@ function App() {
         </p>
       </header>
       <strong>
-        Current access · monthly value $
+        Renewing plans · monthly value $
         {(domain.activeRevenue(items) / 100).toFixed(2)}
       </strong>
       {error && <p role="alert">{error}</p>}
@@ -72,6 +73,7 @@ function App() {
           </button>
         </article>
       ))}
+      <ApiConsole endpoint={endpoint} />
     </main>
   );
 }
