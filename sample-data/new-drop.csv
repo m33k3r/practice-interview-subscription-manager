@@ -1,0 +1,4 @@
+id,customer,monthly_cents,period_end,cancelling
+1,Aster,2900,2027-04-15,false
+2,Beacon,7900,2027-03-14,true
+4,Drift,2900,2027-03-20,true
