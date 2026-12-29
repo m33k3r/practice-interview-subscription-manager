@@ -1,0 +1,6 @@
+[
+  {"id": 1, "customer": "Aster", "monthly_cents": 2900, "period_end": "2027-03-15", "cancelling": false, "status": "Active"},
+  {"id": 2, "customer": "Beacon", "monthly_cents": 7900, "period_end": "2027-03-15", "cancelling": true, "status": "Ending"},
+  {"id": 3, "customer": "Cedar", "monthly_cents": 4900, "period_end": "2027-03-14", "cancelling": true, "status": "Expired"},
+  {"id": 4, "customer": "Drift", "monthly_cents": 2900, "period_end": "2027-03-20", "cancelling": true, "status": "Ending"}
+]
